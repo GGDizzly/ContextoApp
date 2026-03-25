@@ -142,29 +142,30 @@ export default function App() {
 const styles = StyleSheet.create({
   container: { 
     flex: 1, 
-    backgroundColor: '#f2f2f7' 
+    backgroundColor: '#121212' 
   },
   title: { 
     fontSize: 32, 
     fontWeight: '800', 
     marginTop: 40, 
-    color: '#1c1c1e' 
+    color: '#f2f2f7' 
   },
   subtitle: { 
     fontSize: 16, 
-    color: '#8e8e93', 
+    color: '#fafaff', 
     marginBottom: 20 
   },
   input: { 
     width: '90%', 
     height: 120, 
-    backgroundColor: '#fff', 
+    backgroundColor: '#575151', 
     borderRadius: 15, 
     padding: 20, 
     fontSize: 18, 
     borderWidth: 1, 
     borderColor: '#d1d1d6', 
-    textAlignVertical: 'top' 
+    textAlignVertical: 'top', 
+    color: '#ffffff'
   },
   button: { 
     backgroundColor: '#007aff', 
@@ -175,13 +176,13 @@ const styles = StyleSheet.create({
     alignItems: 'center' 
   },
   buttonText: { 
-    color: '#fff', 
+    color: '#ffffff', 
     fontWeight: 'bold', 
     fontSize: 18 
   },
   resultCard: { 
     width: '90%', 
-    backgroundColor: '#fff', 
+    backgroundColor: '#575151', 
     borderRadius: 15, 
     padding: 20, 
     marginTop: 25, 
@@ -192,7 +193,7 @@ const styles = StyleSheet.create({
   },
   resultText: { 
     fontSize: 18, 
-    color: '#2c2c2e', 
+    color: '#ffffff', 
     lineHeight: 26 
   },
 
@@ -204,11 +205,11 @@ const styles = StyleSheet.create({
   historyTitle: { 
     fontSize: 22, 
     fontWeight: 'bold', 
-    color: '#1c1c1e', 
+    color: '#ffffff', 
     marginBottom: 15 
   },
   historyCard: { 
-    backgroundColor: '#fff', 
+    backgroundColor: '#575151', 
     padding: 15, 
     borderRadius: 12, 
     marginBottom: 10, 
@@ -217,11 +218,11 @@ const styles = StyleSheet.create({
   },
   historyOriginal: { 
     fontWeight: 'bold', 
-    color: '#007aff', 
+    color: '#97bee8', 
     marginBottom: 5 
   },
   historyResult: { 
-    color: '#3a3a3c', 
+    color: '#fcfcff', 
     fontSize: 14 
   },
 });
